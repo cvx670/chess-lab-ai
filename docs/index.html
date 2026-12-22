@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chess Lab · Play the bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">CHESS LAB / LIVE DEMO</span><h1>Play the chess bot</h1>
+      <p>A neural network evaluates positions while a search explores the next moves.</p></header>
+    <section class="layout" aria-label="Chess game">
+      <div class="board-wrap"><div id="board" class="board" aria-label="Chessboard"></div></div>
+      <aside>
+        <span class="eyebrow">GAME STATUS</span>
+        <h2 id="status" aria-live="polite">Loading model…</h2>
+        <p>You play White. Select a piece, then its destination.</p>
+        <div class="actions"><button id="undo" disabled>Undo move</button><button id="reset">New game</button></div>
+        <label for="depth">Search depth</label>
+        <select id="depth"><option value="1">1 ply · fast</option><option value="2" selected>2 plies · standard</option></select>
+        <h3>Move history</h3><ol id="moves"></ol>
+      </aside>
+    </section>
+    <footer>Browser inference uses the exported champion model. Pieces are Unicode chess symbols.</footer>
+  </main>
+  <script src="chess.js"></script>
+</body>
+</html>
